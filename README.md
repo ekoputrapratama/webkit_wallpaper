@@ -1,5 +1,23 @@
 # WebKit Wallpaper
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** Its successor is
+> **WebWallpaper**, a rewrite in Rust that runs on Windows and Linux and uses
+> the same theme format, so your themes keep working.
+>
+> - **Windows 10/11:** get it free from the
+>   [Microsoft Store](https://apps.microsoft.com/detail/9NHVLTZD5VDR).
+> - **Linux** (X11, and Wayland on KDE Plasma 6, Hyprland, Sway, COSMIC and
+>   other wlroots desktops; not GNOME on Wayland yet): download the
+>   `linux-x64` tarball from the
+>   [WebWallpaper releases](https://github.com/ekoputrapratama/webwallpaper-rs/releases).
+>   It also picks up themes already in `~/.local/share/webkit_wallpaper/themes`.
+> - **KDE Plasma:** you can also use the
+>   [webwallpaper-kde](https://github.com/ekoputrapratama/webwallpaper-kde) wallpaper plugin.
+> - **Themes:** browse and share them at [webwallpaper.vercel.app](https://webwallpaper.vercel.app).
+>
+> The code below stays available to read and download.
+
 A Linux desktop wallpaper app that renders web pages and WebGL shaders as your background. Browse and install themes from the community store, or load any URL directly.
 
 ![License](https://img.shields.io/badge/license-MIT-blue)
